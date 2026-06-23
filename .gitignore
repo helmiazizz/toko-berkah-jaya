@@ -1,0 +1,18 @@
+# NetBeans project-specific directories
+build/
+nbbuild/
+dist/
+nbproject/private/
+nbproject/Makefile-genesis.properties
+
+# Compiled Java class files
+*.class
+bin/
+
+# Crash logs and other logs
+*.log
+**/log/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
